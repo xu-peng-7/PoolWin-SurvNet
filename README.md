@@ -2,7 +2,7 @@
 
 Official repository for **"Survival modeling around appointment windows for last-mile parcel pickup"**.
 
-> **Status:** Manuscript currently under peer review (*Scientific Reports*).  
+> **Status:** Manuscript currently under peer review.  
 > **Code Release Policy:** The complete source code, data-processing pipeline, leakage-verification scripts, trained evaluation configs, and plotting scripts will be made publicly available in this repository upon manuscript acceptance. During peer review, editors and reviewers may request private access to the full codebase by contacting the corresponding authors listed in the manuscript.
 
 ---
@@ -49,4 +49,4 @@ This study uses only publicly available data:
 ## License & Contact
 
 - **License:** Will be released under the **MIT License** upon publication.
-- **Peer-Review Access / Inquiries:** Please contact the corresponding authors listed in the manuscript.
+- **Peer-Review Access / Inquiries:** Please contact the corresponding authors listed in the manuscript (`qjw@cqpue.edu.cn`; `xupeng9702@gmail.com`).
